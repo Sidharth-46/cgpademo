@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>CGPA Calculator</h1>
+
+    <!-- previous CGPA (optional) -->
+    <div class="input-group">
+      <label for="prevCgpa">Previous CGPA:</label>
+      <input type="number" step="0.01" id="prevCgpa">
+    </div>
+
+    <h2>Subjects</h2>
+    <div id="subjectsContainer"></div>
+
+    <div class="btn-group">
+      <button onclick="addSubject()">Add Subject</button>
+      <button onclick="removeSubject()">Remove Subject</button>
+    </div>
+
+    <button class="calculate-btn" onclick="calculate()">Calculate</button>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
